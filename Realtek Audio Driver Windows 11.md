@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/tGTKgPLmFY5z5fLNl">
+<a href="https://share.google/RhzCDGx1htaLq3Cy1">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_DRIVER-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=005EA6" alt="Download Driver" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/tGTKgPLmFY5z5fLNl">
+<a href="https://share.google/RhzCDGx1htaLq3Cy1">
   <img src="https://img.shields.io/badge/⚙️_INSTALL_GUIDE-00A4EF?style=for-the-badge&logo=settings&logoColor=white&labelColor=007DB8" alt="Install Guide" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/tGTKgPLmFY5z5fLNl">
+<a href="https://share.google/RhzCDGx1htaLq3Cy1">
   <img src="https://img.shields.io/badge/📚_DOCS-00B4D8?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=008CA8" alt="Docs" height="45"/>
 </a>
 
@@ -149,13 +149,13 @@ Audio still not working after install? Need help troubleshooting?
 
 <div align="center">
 
-<a href="https://share.google/tGTKgPLmFY5z5fLNl">
+<a href="https://share.google/RhzCDGx1htaLq3Cy1">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/tGTKgPLmFY5z5fLNl">
+<a href="https://share.google/RhzCDGx1htaLq3Cy1">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-0078D6?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/tGTKgPLmFY5z5fLNl">
+<a href="https://share.google/RhzCDGx1htaLq3Cy1">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-00B4D8?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
